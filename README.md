@@ -1,4 +1,5 @@
 # first demo
 This is my first git repository
 <br>
-Author- Ritesh Yadav
+Author- Ritesh Yadav (iet lucknow)
+
